@@ -1,44 +1,4 @@
 # ChanceCalc
-### What is ChanceCalc?
-ChanceCalc+ is an Excel add-in that creates models that use the Data Table function to simulate uncertain outcomes either by reading Stochastic Libraries or performing Monte Carlo simulation.
-
-The models created with ChanceCalc do not require the add-in to run and may be shared with any Excel user. 
-
-### Why does it exist?
-Many Excel users represent uncertain assumptions as single average inputs. This leads to a set of systematic errors known as the [Flaw of Averages.](https://www.flawofaverages.com/) Models built with ChanceCalc+ can cure these errors, leading to better decisions in the face of uncertainty.
-
-### Who should use it?
-Anyone using Excel who is uncertain about their input assumptions.
-
-### Quick video demo
-See the Introduction to ChanceCalc video at the [ProbabilityManagement YouTube channel.](https://www.youtube.com/channel/UCn9qBDt8E1l3z9PX_D1eZgg)
-
-## Requirements
-
-Microsoft Excel
-
-## Brief Explanation of files in src\ folder:
-
-- [`ChanceCalc_Plus.xlam`](<src/ChanceCalc_Plus.xlam>) - the core addin
-
-- [`ELDMetalogs_v11.xlsx`](<src/ELDMetalogs_v11.xlsx>), [`ELDMetalogs_v11_multi.xlsx`](<src/ELDMetalogs_v11_multi.xlsx>), [`Metalogs_v11.xlsx`](<src/Metalogs_v11.xlsx>) - used with the Metalog tab to create metalog formulas to fit given data sets
-
-- [`help_SPT_column.jpg`](<src/help_SPT_column.jpg>), [`help_SPT_row.jpg`](<src/help_SPT_row.jpg>) - help images displayed by Monte Carlo | Generate Distribution | SPT Metalog | Help
-
-- [`horizontal 1-line layout template.xlsx`](<src/horizontal 1-line layout template.xlsx>), [`vertical 1-col layout template.xlsx`](<src/vertical 1-col layout template.xlsx>) - hold formulas for SPT Metalog that can be copied down or across. Used by Monte Carlo | Generate Distribution | SPT Metalog
-
-- [`Metalog Sum of IID Triangulars and Lognormals.xlsx`](<src/Metalog Sum of IID Triangulars and Lognormals.xlsx>) - Used by the following features:
-  - Monte Carlo | Generate Distribution | Triangular, SUM Multple IIDs checkbox
-  - Monte Carlo | Generate Distribution | Lognormal (Percentile)
-  - Monte Carlo | Generate Distribution | Lognormal (Mean and Stdev)
-  - Monte Carlo | Generate Distribution | Lognormal (True Mean and Stdev), Sum Multiply IIDs checkbox
-
-- [`Palette.xlsx`](<src/Palette.xlsx>) - Used by Settings dialog
-
-- [`SPT Metalogs for SIPmath.xlsx`](<src/SPT Metalogs for SIPmath.xlsx>) - Contains pre-built SPT Metalog formulas for SIPmath integration
-
-- [`PM_Lambda_functions.xlam`](<src/PM_Lambda_functions.xlam>) - Dynamic Arrays and Lambda Functions are two recent powerful additions to Excel, and can greatly simplify the use of the HDR random number generator and Metalog Quantile functions in ChanceCalc. Because there are still a significant number of users who have not upgraded to the latest versions of Excel, we have provided Lambda Function support as a separate add-in.
-
 ## Installation
 
 - Download the ZIP archive with the current version of ChanceCalc from [here](https://github.com/probability-management/ChanceCalc/releases/)
@@ -171,4 +131,44 @@ Please see [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines on how to contribut
 ## License
 
 This project is licensed under the [MIT License](https://github.com/probability-management/ChanceCalc/blob/main/LICENSE)
+
+### What is ChanceCalc?
+ChanceCalc+ is an Excel add-in that creates models that use the Data Table function to simulate uncertain outcomes either by reading Stochastic Libraries or performing Monte Carlo simulation.
+
+The models created with ChanceCalc do not require the add-in to run and may be shared with any Excel user. 
+
+### Why does it exist?
+Many Excel users represent uncertain assumptions as single average inputs. This leads to a set of systematic errors known as the [Flaw of Averages.](https://www.flawofaverages.com/) Models built with ChanceCalc+ can cure these errors, leading to better decisions in the face of uncertainty.
+
+### Who should use it?
+Anyone using Excel who is uncertain about their input assumptions.
+
+### Quick video demo
+See the Introduction to ChanceCalc video at the [ProbabilityManagement YouTube channel.](https://www.youtube.com/channel/UCn9qBDt8E1l3z9PX_D1eZgg)
+
+## Requirements
+
+Microsoft Excel
+
+## Brief Explanation of files in src\ folder:
+
+- [`ChanceCalc_Plus.xlam`](<src/ChanceCalc_Plus.xlam>) - the core addin
+
+- [`ELDMetalogs_v11.xlsx`](<src/ELDMetalogs_v11.xlsx>), [`ELDMetalogs_v11_multi.xlsx`](<src/ELDMetalogs_v11_multi.xlsx>), [`Metalogs_v11.xlsx`](<src/Metalogs_v11.xlsx>) - used with the Metalog tab to create metalog formulas to fit given data sets
+
+- [`help_SPT_column.jpg`](<src/help_SPT_column.jpg>), [`help_SPT_row.jpg`](<src/help_SPT_row.jpg>) - help images displayed by Monte Carlo | Generate Distribution | SPT Metalog | Help
+
+- [`horizontal 1-line layout template.xlsx`](<src/horizontal 1-line layout template.xlsx>), [`vertical 1-col layout template.xlsx`](<src/vertical 1-col layout template.xlsx>) - hold formulas for SPT Metalog that can be copied down or across. Used by Monte Carlo | Generate Distribution | SPT Metalog
+
+- [`Metalog Sum of IID Triangulars and Lognormals.xlsx`](<src/Metalog Sum of IID Triangulars and Lognormals.xlsx>) - Used by the following features:
+  - Monte Carlo | Generate Distribution | Triangular, SUM Multple IIDs checkbox
+  - Monte Carlo | Generate Distribution | Lognormal (Percentile)
+  - Monte Carlo | Generate Distribution | Lognormal (Mean and Stdev)
+  - Monte Carlo | Generate Distribution | Lognormal (True Mean and Stdev), Sum Multiply IIDs checkbox
+
+- [`Palette.xlsx`](<src/Palette.xlsx>) - Used by Settings dialog
+
+- [`SPT Metalogs for SIPmath.xlsx`](<src/SPT Metalogs for SIPmath.xlsx>) - Contains pre-built SPT Metalog formulas for SIPmath integration
+
+- [`PM_Lambda_functions.xlam`](<src/PM_Lambda_functions.xlam>) - Dynamic Arrays and Lambda Functions are two recent powerful additions to Excel, and can greatly simplify the use of the HDR random number generator and Metalog Quantile functions in ChanceCalc. Because there are still a significant number of users who have not upgraded to the latest versions of Excel, we have provided Lambda Function support as a separate add-in.
 
