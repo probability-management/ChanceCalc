@@ -1,4 +1,26 @@
 # ChanceCalc
+## License
+
+This project is licensed under the [MIT License](https://github.com/probability-management/ChanceCalc/blob/main/LICENSE)
+
+### What is ChanceCalc?
+ChanceCalc+ is an Excel add-in that creates models that use the Data Table function to simulate uncertain outcomes either by reading Stochastic Libraries or performing Monte Carlo simulation.
+
+The models created with ChanceCalc do not require the add-in to run and may be shared with any Excel user. 
+
+### Why does it exist?
+Many Excel users represent uncertain assumptions as single average inputs. This leads to a set of systematic errors known as the [Flaw of Averages.](https://www.flawofaverages.com/) Models built with ChanceCalc+ can cure these errors, leading to better decisions in the face of uncertainty.
+
+### Who should use it?
+Anyone using Excel who is uncertain about their input assumptions.
+
+### Quick video demo
+See the Introduction to ChanceCalc video at the [ProbabilityManagement YouTube channel.](https://www.youtube.com/channel/UCn9qBDt8E1l3z9PX_D1eZgg)
+
+## Requirements
+
+Microsoft Excel
+
 ## Installation
 
 - Download the ZIP archive with the current version of ChanceCalc from [here](https://github.com/probability-management/ChanceCalc/releases/)
@@ -127,28 +149,6 @@ Example models are available in the [examples/](examples/) folder demonstrating 
 ## Contributing
 
 Please see [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines on how to contribute to this project.
-
-## License
-
-This project is licensed under the [MIT License](https://github.com/probability-management/ChanceCalc/blob/main/LICENSE)
-
-### What is ChanceCalc?
-ChanceCalc+ is an Excel add-in that creates models that use the Data Table function to simulate uncertain outcomes either by reading Stochastic Libraries or performing Monte Carlo simulation.
-
-The models created with ChanceCalc do not require the add-in to run and may be shared with any Excel user. 
-
-### Why does it exist?
-Many Excel users represent uncertain assumptions as single average inputs. This leads to a set of systematic errors known as the [Flaw of Averages.](https://www.flawofaverages.com/) Models built with ChanceCalc+ can cure these errors, leading to better decisions in the face of uncertainty.
-
-### Who should use it?
-Anyone using Excel who is uncertain about their input assumptions.
-
-### Quick video demo
-See the Introduction to ChanceCalc video at the [ProbabilityManagement YouTube channel.](https://www.youtube.com/channel/UCn9qBDt8E1l3z9PX_D1eZgg)
-
-## Requirements
-
-Microsoft Excel
 
 ## Brief Explanation of files in src\ folder:
 
