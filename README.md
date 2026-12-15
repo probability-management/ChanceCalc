@@ -82,7 +82,8 @@ Example models are available in the [examples/](examples/) folder demonstrating 
         - Look for a check box named "Unblock" At the bottom of the "Properties" dialog; check it on.
             - If there is no check box, then the file is already unblocked.
         - Press OK.
-
+- You used to have a product called SIPmath Toools, what happened to that?
+        - [Legacy (unsupported) SIPmath Tools are available here.](https://github.com/probability-management/ChanceCalc/releases/download/legacy-sipmath-tools/Legacy_SIPmath_Tools_for_Mac_or_PC.zip)
 
 
 
